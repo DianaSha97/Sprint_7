@@ -1,0 +1,28 @@
+<div>POST to http://qa-scooter.praktikum-services.ru/api/v1/courier</div>
+
+<h4>Body</h4>
+<div>
+    <pre class="preformated-text">
+{
+    &quot;login&quot;: &quot;courier_46ae8195-c069-4e13-8340-7ced8ab54e5a&quot;,
+    &quot;password&quot;: &quot;pass_e702e375-5286-4efa-a52c-c0eb0033c004&quot;,
+    &quot;firstName&quot;: &quot;name_bb286890-7e40-4a36-a6f9-450cdab468e8&quot;
+}    </pre>
+</div>
+
+<h4>Headers</h4>
+<div>
+        <div>Accept: */*</div>
+        <div>Content-Type: application/json</div>
+</div>
+
+
+
+<h4>Curl</h4>
+<div>
+curl -v -X POST &#39;http://qa-scooter.praktikum-services.ru/api/v1/courier&#39; -H &#39;Accept: */*&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;login&quot;: &quot;courier_46ae8195-c069-4e13-8340-7ced8ab54e5a&quot;,
+    &quot;password&quot;: &quot;pass_e702e375-5286-4efa-a52c-c0eb0033c004&quot;,
+    &quot;firstName&quot;: &quot;name_bb286890-7e40-4a36-a6f9-450cdab468e8&quot;
+}&#39;
+</div>
